@@ -24,25 +24,6 @@ The application provides a centralized platform for managing employees, departme
 | **API Documentation** | Interactive Swagger UI and OpenAPI documentation |
 
 ---
-
-## Screenshots
-
-Add your application screenshots to `docs/Screenshots/` using the filenames below.
-
-| Login Page | Dashboard |
-|---|---|
-| ![Login](docs/Screenshots/login.png) | ![Dashboard](docs/Screenshots/dashboard.png) |
-
-| Employee Management | Department Management |
-|---|---|
-| ![Employees](docs/Screenshots/employees.png) | ![Departments](docs/Screenshots/departments.png) |
-
-### Salary Management
-
-![Salary Management](docs/Screenshots/salary.png)
-
----
-
 ## Tech Stack
 
 ### Backend
